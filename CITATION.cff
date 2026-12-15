@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Go2-Loco: Text-Conditioned Quadruped Locomotion via Flow-Matching Imitation Learning"
+repository-code: "https://github.com/xufeng-wang/go2-loco"
+abstract: >-
+  A two-stage implementation of text-driven quadruped locomotion:
+  a frozen Chinese BGE encoder with a projection MLP maps text to a structured
+  command, and a flow-matching policy maps the command and proprioceptive
+  history to 50 Hz joint actions. Trained and evaluated entirely in MuJoCo.
+authors:
+  - name: "keith"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+keywords:
+  - quadruped locomotion
+  - text conditioning
+  - flow matching
+  - MuJoCo
+  - imitation learning
+references:
+  - type: software
+    title: "go2_rl_lab (CTS MoE expert)"
+    authors: ["wty-yy"]
+    url: "https://github.com/wty-yy/go2_rl_lab"
+  - type: software
+    title: "DMLoco"
+    authors: ["queenxy"]
+    url: "https://github.com/queenxy/DMLoco"
+  - type: article
+    title: "Integrating Diffusion-based Multi-task Learning with Online Reinforcement Learning for Robust Quadruped Robot Control"
+    authors: ["Xinyao Qin", "Xiaoteng Ma", "Yang Qi", "Qihan Liu", "Chuanyi Xue", "Ning Gui", "Qinyu Dong", "Jun Yang", "Bin Liang"]
+    year: 2025
+    url: "https://arxiv.org/abs/2507.05674"

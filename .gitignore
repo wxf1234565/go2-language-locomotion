@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# 大模型权重（体积大，由用户自行下载）
+models/bge-*/
+models/*.pt
+!models/policy_flat.pt
+!models/policy_slope.pt
+!models/policy_stairs.pt
+!models/text_command.pt
+
+# 第三方仓库
+third_party/
+
+# 中间产物
+*.npz
+!data/*.npz
+*.log
+data/train_mixed.npz
+data/train_lateral.npz
+data/train_turning.npz
+data/train_combined.npz
+results/metrics/
+
+# 系统
+.DS_Store
+Thumbs.db

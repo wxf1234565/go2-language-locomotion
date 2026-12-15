@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "go2-loco"
+version = "1.0.0"
+description = "Text-conditioned quadruped locomotion via flow matching (MuJoCo)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "keith" }]
+keywords = ["quadruped", "locomotion", "text-conditioned", "flow-matching", "mujoco"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.24",
+    "mujoco>=3.0",
+    "transformers>=4.40",
+    "huggingface_hub",
+    "matplotlib",
+    "imageio",
+    "imageio-ffmpeg",
+]
+
+
+[project.urls]
+Homepage = "https://github.com/xufeng-wang/go2-loco"
+
+[tool.setuptools]
+packages = ["src"]
